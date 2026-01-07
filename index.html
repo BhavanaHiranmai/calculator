@@ -1,0 +1,44 @@
+<html>
+  <head>
+    <title>calculator</title>
+  </head>
+  <body>
+    <script>
+      const submit = () => {
+        const one = document.getElementById("one");
+        const two = document.getElementById("two");
+        const op = document.getElementById("op");
+        // document.write(first.value, second.value, operator.value);
+        f = Number(one.value);
+        s = Number(two.value);
+        switch (op.value) {
+          case "+":
+            f += s;
+            break;
+          case "-":
+            f -= s;
+            break;
+          case "*":
+            f *= s;
+            break;
+          case "/":
+            f /= s;
+        }
+        const ans = document.getElementById("button");
+        ans.innerText = f;
+      };
+    </script>
+
+    <input type="text" id="one" />
+    <select id="op">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+
+    <input type="text" id="two" />
+    <button id="button" onclick="submit()">calculate</button>
+    <br />
+  </body>
+</html>
